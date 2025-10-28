@@ -1,0 +1,31 @@
+ZIP skeleton for SoundGoat:
+
+```
+SoundGoat.zip
+└─ SoundGoat/
+   ├─ engine/
+   │  ├─ demo/
+   │  │  └─ index.html        # Stereo delay + low-pass demo
+   │  ├─ wasm-dsp/
+   │  │  └─ glue.c            # Emscripten stub
+   │  ├─ README.md
+   │  └─ LICENSE               # GPLv3 for engine
+   ├─ ui/
+   │  ├─ README.md
+   │  ├─ LICENSE               # MIT for UI
+   │  └─ src/
+   │     └─ placeholder.js    # Starter UI code
+   ├─ gremlin/
+   │  ├─ prototypes/
+   │  │  └─ chaos-mode.js     # Stereo delay + low-pass prototype
+   │  ├─ README.md
+   │  └─ LICENSE               # MIT for prototyping
+   └─ .gitignore
+```
+
+All README files contain project description and license info.
+`index.html` in `engine/demo` includes the stereo delay + low-pass prototype you requested.
+`wasm-dsp/glue.c` is a stub ready for Emscripten compilation.
+`.gitignore` includes node_modules, build artifacts, and typical web files.
+
+This ZIP is ready to unzip, push to GitHub, and begin development.
